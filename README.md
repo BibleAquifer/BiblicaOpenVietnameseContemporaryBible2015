@@ -8,6 +8,10 @@ _Biblica® Open Vietnamese Contemporary Bible 2015_ © 1982, 1987, 1994, 2005, 2
 
 This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) license.
 
+## Audio
+
+© 2018 Biblica, Inc. and Davar Partners International. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.
@@ -22,4 +26,4 @@ The _Biblica® Open Vietnamese Contemporary Bible 2015_, also known as the _Bibl
 
 This edition is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
-This edition was retrieved from [open.bible](https://open.bible/bibles/biblica-open-hausa-contemporary-bible-2020).
+This edition was retrieved from [open.bible](https://open.bible/bibles/biblica-open-vietnamese-contemporary-bible-2015).
