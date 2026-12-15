@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "BiblicaOpenVietnameseContemporaryBible2015",
-"date_created": "2026-10-30",
+"date_created": "2026-12-14",
 "language": "vie",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-10-30T08:29:01.205452"
+"dateCreated": "2026-12-14T17:52:39.054584"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "BiblicaOpenVietnameseContemporaryBible2015": {
-"timestamp": "2026-10-30T08:29:01.205452"
+"timestamp": "2026-12-14T17:52:39.054584"
 }
 }
 },
@@ -32747,6 +32747,468 @@
 "REV": []
 }
 },
+"audio/01GENOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 303445,
+"scope": {
+"GEN": []
+}
+},
+"audio/02EXOOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 240334,
+"scope": {
+"EXO": []
+}
+},
+"audio/03LEVOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 169851,
+"scope": {
+"LEV": []
+}
+},
+"audio/04NUMOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 253449,
+"scope": {
+"NUM": []
+}
+},
+"audio/05DEUOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 190531,
+"scope": {
+"DEU": []
+}
+},
+"audio/06JOSOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 130932,
+"scope": {
+"JOS": []
+}
+},
+"audio/07JDGOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 122496,
+"scope": {
+"JDG": []
+}
+},
+"audio/08RUTOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 17210,
+"scope": {
+"RUT": []
+}
+},
+"audio/091SAOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 160806,
+"scope": {
+"1SA": []
+}
+},
+"audio/102SAOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 137767,
+"scope": {
+"2SA": []
+}
+},
+"audio/111KIOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 160305,
+"scope": {
+"1KI": []
+}
+},
+"audio/122KIOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 142534,
+"scope": {
+"2KI": []
+}
+},
+"audio/131CHOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 185944,
+"scope": {
+"1CH": []
+}
+},
+"audio/142CHOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 164902,
+"scope": {
+"2CH": []
+}
+},
+"audio/15EZROVCB.timing.json": {
+"mimeType": "text/json",
+"size": 55414,
+"scope": {
+"EZR": []
+}
+},
+"audio/16NEHOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 80273,
+"scope": {
+"NEH": []
+}
+},
+"audio/17ESTOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 34211,
+"scope": {
+"EST": []
+}
+},
+"audio/18JOBOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 213503,
+"scope": {
+"JOB": []
+}
+},
+"audio/19PSAOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 506063,
+"scope": {
+"PSA": []
+}
+},
+"audio/20PROOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 181083,
+"scope": {
+"PRO": []
+}
+},
+"audio/21ECCOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 45139,
+"scope": {
+"ECC": []
+}
+},
+"audio/22SNGOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 24254,
+"scope": {
+"SNG": []
+}
+},
+"audio/23ISAOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 261689,
+"scope": {
+"ISA": []
+}
+},
+"audio/24JEROVCB.timing.json": {
+"mimeType": "text/json",
+"size": 271441,
+"scope": {
+"JER": []
+}
+},
+"audio/25LAMOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 30500,
+"scope": {
+"LAM": []
+}
+},
+"audio/26EZKOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 253043,
+"scope": {
+"EZK": []
+}
+},
+"audio/27DANOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 70500,
+"scope": {
+"DAN": []
+}
+},
+"audio/28HOSOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 40938,
+"scope": {
+"HOS": []
+}
+},
+"audio/29JOLOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 14505,
+"scope": {
+"JOL": []
+}
+},
+"audio/30AMOOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 29984,
+"scope": {
+"AMO": []
+}
+},
+"audio/31OBAOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 4367,
+"scope": {
+"OBA": []
+}
+},
+"audio/32JONOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 10217,
+"scope": {
+"JON": []
+}
+},
+"audio/33MICOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 21737,
+"scope": {
+"MIC": []
+}
+},
+"audio/34NAMOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"NAM": []
+}
+},
+"audio/35HABOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 11480,
+"scope": {
+"HAB": []
+}
+},
+"audio/36ZEPOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 10913,
+"scope": {
+"ZEP": []
+}
+},
+"audio/37HAGOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 7829,
+"scope": {
+"HAG": []
+}
+},
+"audio/38ZECOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 43587,
+"scope": {
+"ZEC": []
+}
+},
+"audio/39MALOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 11543,
+"scope": {
+"MAL": []
+}
+},
+"audio/40MATOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 210148,
+"scope": {
+"MAT": []
+}
+},
+"audio/41MRKOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 131633,
+"scope": {
+"MRK": []
+}
+},
+"audio/42LUKOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 224155,
+"scope": {
+"LUK": []
+}
+},
+"audio/43JHNOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 171763,
+"scope": {
+"JHN": []
+}
+},
+"audio/44ACTOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 197736,
+"scope": {
+"ACT": []
+}
+},
+"audio/45ROMOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 85957,
+"scope": {
+"ROM": []
+}
+},
+"audio/461COOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 86959,
+"scope": {
+"1CO": []
+}
+},
+"audio/472COOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 52045,
+"scope": {
+"2CO": []
+}
+},
+"audio/48GALOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 29804,
+"scope": {
+"GAL": []
+}
+},
+"audio/49EPHOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 30938,
+"scope": {
+"EPH": []
+}
+},
+"audio/50PHPOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 20801,
+"scope": {
+"PHP": []
+}
+},
+"audio/51COLOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 19100,
+"scope": {
+"COL": []
+}
+},
+"audio/521THOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 18026,
+"scope": {
+"1TH": []
+}
+},
+"audio/532THOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"2TH": []
+}
+},
+"audio/541TIOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 22622,
+"scope": {
+"1TI": []
+}
+},
+"audio/552TIOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 16832,
+"scope": {
+"2TI": []
+}
+},
+"audio/56TITOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 9590,
+"scope": {
+"TIT": []
+}
+},
+"audio/57PHMOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"PHM": []
+}
+},
+"audio/58HEBOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 60596,
+"scope": {
+"HEB": []
+}
+},
+"audio/59JASOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 21806,
+"scope": {
+"JAS": []
+}
+},
+"audio/601PEOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1PE": []
+}
+},
+"audio/612PEOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 12425,
+"scope": {
+"2PE": []
+}
+},
+"audio/621JNOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1JN": []
+}
+},
+"audio/632JNOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 2855,
+"scope": {
+"2JN": []
+}
+},
+"audio/643JNOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 3233,
+"scope": {
+"3JN": []
+}
+},
+"audio/65JUDOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"JUD": []
+}
+},
+"audio/66REVOVCB.timing.json": {
+"mimeType": "text/json",
+"size": 82414,
+"scope": {
+"REV": []
+}
+},
 "md/18.content.md": {
 "mimeType": "text/markdown",
 "size": 157290,
@@ -34138,6 +34600,9 @@
 "licenses": [
 {
 "url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en"
 }
 ],
 "shortStatements": [
@@ -34150,6 +34615,11 @@
 "statement": "<p>Biblica® Thiên Ban Kinh Thánh Hiện Đại™ (Bible) © 1982, 1987, 1994, 2005, 2015 Biblica, Inc",
 "mimetype": "text/html",
 "lang": "vi"
+},
+{
+"statement": "<p>Audio: © 2018 Biblica, Inc. and Davar Partners International. Licensed under CC BY-SA 4.0.</p>",
+"mimetype": "text/html",
+"lang": "en"
 }
 ]
 }
